@@ -25,7 +25,6 @@ lefthook install
 Replace or extend the template files to fit your project:
 
 - **`src/`** — Replace the placeholder library, CLI, and tests with your own code.
-- **`CLAUDE.md`** — Replace with guidance specific to your project.
 - **`LICENSE`** — Replace with your preferred license, or keep the [Unlicense](https://unlicense.org/).
 - **`package.json`** — Update the package name, description, version, and other metadata.
 - **`README.md`** — Replace with a description of your project.
