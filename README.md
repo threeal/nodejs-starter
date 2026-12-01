@@ -56,10 +56,10 @@ For each release:
 
 Once the package exists on npm, you can replace the token with [trusted publishing](https://docs.npmjs.com/trusted-publishers/): add a trusted publisher on npm for your repository and `publish.yaml`, then delete the `NPM_TOKEN` secret after a release has staged through it.
 
-## Framework-Specific Templates
+## Stack-Specific Templates
 
-For a more opinionated starting point in a specific framework:
+For a more opinionated starting point in a specific stack:
 
-- **[Action Starter](https://github.com/threeal/action-starter)** — JavaScript GitHub Action projects.
-- **[Discord Bot Starter](https://github.com/threeal/discord-bot-starter)** — Discord bot projects.
-- **[React Starter](https://github.com/threeal/react-starter)** — React app projects.
+- **[Action Starter](https://github.com/threeal/action-starter)** — JavaScript GitHub Action in TypeScript.
+- **[Discord Bot Starter](https://github.com/threeal/discord-bot-starter)** — Discord bot in TypeScript.
+- **[React Starter](https://github.com/threeal/react-starter)** — React app in TypeScript.
