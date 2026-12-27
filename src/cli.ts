@@ -6,7 +6,14 @@ import { hideBin } from "yargs/helpers";
 import { fibonacciSequence } from "./fibonacci.js";
 
 const require = createRequire(import.meta.url);
-const { version } = require("../package.json") as { version: string };
+const packageJson: unknown = require("../package.json");
+const version =
+  typeof packageJson === "object" &&
+  packageJson !== null &&
+  "version" in packageJson &&
+  typeof packageJson.version === "string"
+    ? packageJson.version
+    : "unknown";
 
 await yargs(hideBin(process.argv))
   .scriptName("bonacci")
