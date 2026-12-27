@@ -28,18 +28,15 @@
     "yargs": "^18.2.1"
   },
   "devDependencies": {
-    "@eslint/js": "^10.0.1",
     "@tsconfig/node26": "^26.0.2",
     "@types/node": "^26.6.12",
     "@types/yargs": "^17.0.35",
     "@vitest/coverage-v8": "^5.1.2",
-    "eslint": "^10.17.0",
-    "eslint-plugin-jsdoc": "^65.9.3",
-    "jiti": "^2.7.0",
+    "oxlint": "^1.99.0",
+    "oxlint-tsgolint": "^7.1.2000",
     "prettier": "^3.10.3",
     "prettier-plugin-organize-imports": "^4.3.0",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.77.0",
     "vitest": "^5.1.2"
   },
   "engines": {

@@ -7,7 +7,7 @@
  * @returns A Fibonacci sequence.
  */
 export function fibonacciSequence(n: number): number[] {
-  const sequence = new Array<number>(n).fill(1);
+  const sequence = Array.from({ length: n }, () => 1);
   for (let i = 2; i < n; ++i) {
     sequence[i] = sequence[i - 2] + sequence[i - 1];
   }
