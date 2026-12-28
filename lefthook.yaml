@@ -13,4 +13,4 @@ pre-commit:
       run: pnpm oxlint --fix
 
     - name: fix formatting
-      run: pnpm prettier --write .
+      run: pnpm oxfmt
