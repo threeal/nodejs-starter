@@ -6,9 +6,6 @@ pre-commit:
     - name: install dependencies
       run: pnpm install
 
-    - name: check types
-      run: pnpm tsc
-
     - name: fix lint
       run: pnpm oxlint --fix
 

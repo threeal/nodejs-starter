@@ -11,5 +11,6 @@ export default defineConfig({
     denyWarnings: true,
     reportUnusedDisableDirectives: "error",
     typeAware: true,
+    typeCheck: true,
   },
 });
