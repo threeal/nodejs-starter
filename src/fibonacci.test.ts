@@ -1,4 +1,5 @@
 import { describe, expect, test } from "vitest";
+
 import { fibonacciSequence } from "./fibonacci.js";
 
 describe("fibonacciSequence", () => {
