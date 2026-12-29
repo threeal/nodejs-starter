@@ -1,13 +1,15 @@
 import { defineConfig } from "oxlint";
 
 export default defineConfig({
-  plugins: ["jsdoc", "oxc", "typescript", "unicorn", "vitest"],
+  plugins: ["import", "jsdoc", "node", "oxc", "promise", "typescript", "unicorn", "vitest"],
   categories: {
     correctness: "error",
     suspicious: "error",
+    perf: "error",
   },
   options: {
     denyWarnings: true,
+    reportUnusedDisableDirectives: "error",
     typeAware: true,
   },
 });
